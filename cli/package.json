@@ -1,0 +1,27 @@
+{
+  "name": "postal-cli",
+  "version": "1.0.0",
+  "description": "CLI application for Postal Services Hyperledger Fabric Network",
+  "main": "index.js",
+  "bin": {
+    "postal-cli": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "create-user": "node index.js create-user",
+    "create-parcel": "node index.js create-parcel",
+    "transport": "node index.js transport",
+    "change-status": "node index.js change-status"
+  },
+  "dependencies": {
+    "fabric-ca-client": "^2.5.0",
+    "fabric-network": "^2.5.0",
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "uuid": "^9.0.0"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

@@ -1,0 +1,38 @@
+# crypto-config.yaml
+# Cryptographic configuration for the Postal Services Network
+# Defines organizations, peers, and users
+
+OrdererOrgs:
+  - Name: Orderer
+    Domain: orderer.postal.com
+    EnableNodeOUs: true
+    Specs:
+      - Hostname: orderer
+        SANS:
+          - localhost
+          - 127.0.0.1
+
+PeerOrgs:
+  # Organization 1 - Two cities: Nairobi and Atlanta
+  - Name: Org1
+    Domain: org1.postal.com
+    EnableNodeOUs: true
+    Template:
+      Count: 2  # Nairobi and Atlanta peers
+      SANS:
+        - localhost
+        - 127.0.0.1
+    Users:
+      Count: 1
+
+  # Organization 2 - Singapore
+  - Name: Org2
+    Domain: org2.postal.com
+    EnableNodeOUs: true
+    Template:
+      Count: 1  # Singapore peer
+      SANS:
+        - localhost
+        - 127.0.0.1
+    Users:
+      Count: 1
